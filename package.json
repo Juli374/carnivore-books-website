@@ -1,0 +1,30 @@
+{
+  "name": "carnivore-books-website",
+  "version": "1.0.0",
+  "description": "Professional landing page for Polly Olson's carnivore diet books with free resources and Amazon integration",
+  "main": "index.html",
+  "scripts": {
+    "start": "python -m http.server 8000",
+    "build": "echo 'Static site - no build needed'",
+    "deploy": "echo 'Deploying to Netlify'"
+  },
+  "keywords": [
+    "carnivore",
+    "diet",
+    "books",
+    "polly-olson",
+    "nutrition",
+    "health",
+    "landing-page"
+  ],
+  "author": "Polly Olson",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yuliiparfonov/carnivore-books-website.git"
+  },
+  "homepage": "https://yuliiparfonov.github.io/carnivore-books-website",
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
